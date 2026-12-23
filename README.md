@@ -1,5 +1,7 @@
 # HR Insight AI: Employee Attrition & Performance Decision Support
 
+[![CI](https://github.com/shivamlendghar/employee-attrition-performance-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/shivamlendghar/employee-attrition-performance-ai/actions/workflows/ci.yml)
+
 An academic prototype that estimates employee attrition risk and performance rating, explains predictions with SHAP, and searches HR policy documents.
 
 ## Features
