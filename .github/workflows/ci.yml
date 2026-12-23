@@ -54,7 +54,6 @@ jobs:
         run: |
           pytest tests/ -v \
             --cov=. \
-            --cov-omit="tests/*,venv/*,.venv/*" \
             --cov-report=term-missing \
             --cov-report=xml:coverage.xml
 
