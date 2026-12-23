@@ -108,8 +108,6 @@ Key capabilities:
 
 ---
 
-<<<<<<< HEAD
-
 ## 🛠 Tech Stack
 
 | Layer                  | Technology                         |
@@ -185,7 +183,7 @@ docker build -t hr-attrition-ai .
 
 # Run with environment file
 docker run --env-file .env -p 5000:5000 hr-attrition-ai
-=======
+
 ### 2. Performance Prediction
 
 Predicts employee performance across four ratings:
@@ -393,12 +391,9 @@ These values are the recorded test-set evaluation results from the project's mod
                              │
                              ▼
                      Relevant HR Policies
->>>>>>> origin/main
 ```
 
 ---
-
-<<<<<<< HEAD
 
 ## 📁 Project Structure
 
@@ -462,7 +457,7 @@ hr-insight-ai/
 ├── requirements.txt
 ├── requirements-dev.txt
 └── .env.example
-=======
+
 # Information Retrieval Workflow
 
 ```text
@@ -630,12 +625,9 @@ employee-attrition-performance-ai/
 ├── .gitignore
 ├── requirements.txt
 └── README.md
->>>>>>> origin/main
 ```
 
 ---
-
-<<<<<<< HEAD
 
 ## 🧪 ML Pipeline
 
@@ -812,8 +804,6 @@ Current test suite: **28 tests** covering:
 
 ### Development
 
-=======
-
 # Installation
 
 Clone the repository:
@@ -852,13 +842,9 @@ pip install -r requirements.txt
 
 Start the Flask application:
 
-> > > > > > > origin/main
-
 ```bash
 python app.py
 ```
-
-<<<<<<< HEAD
 
 ### Production (Gunicorn)
 
@@ -871,17 +857,14 @@ gunicorn --bind 0.0.0.0:5000 --workers 2 --threads 4 app:app
 ````bash
 docker build -t hr-attrition-ai .
 docker run --env-file .env -p 5000:5000 hr-attrition-ai
-=======
+
 Open the application in a browser:
 
 ```text
 http://127.0.0.1:5000
->>>>>>> origin/main
 ````
 
 ---
-
-<<<<<<< HEAD
 
 ## 📊 Model Performance
 
@@ -1060,5 +1043,3 @@ to create a single academic HR decision-support workflow.
 **Employee Performance & Attrition Prediction Using Deep Learning**
 
 Academic Project
-
-> > > > > > > origin/main
